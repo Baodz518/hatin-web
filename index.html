@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>HATIN - Wear Your Style</title>
+    <meta
+      name="description"
+      content="HATIN is a premium streetwear eCommerce prototype for baseball caps, built as a responsive design system preview."
+    />
+    <link rel="preconnect" href="https://images.unsplash.com" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Manrope:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="topbar">
+      <span>Free shipping over $60</span>
+      <span>New drop: Urban Curve Collection</span>
+    </div>
+
+    <header class="site-header">
+      <a class="brand" href="#/">
+        <span class="brand-mark">H</span>
+        <span>HATIN</span>
+      </a>
+      <nav class="desktop-nav" aria-label="Main navigation">
+        <a href="#/">Home</a>
+        <a href="#/shop">Shop</a>
+        <a href="#/promotions">Promotions</a>
+        <a href="#/blog">Journal</a>
+        <a href="#/about">About</a>
+        <a href="#/admin">Admin</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-btn" id="searchToggle" aria-label="Search"><i data-lucide="search"></i></button>
+        <a class="icon-btn" href="#/wishlist" aria-label="Wishlist"><i data-lucide="heart"></i></a>
+        <a class="icon-btn cart-link" href="#/cart" aria-label="Cart">
+          <i data-lucide="shopping-bag"></i>
+          <span id="cartCount">0</span>
+        </a>
+        <button class="icon-btn menu-toggle" id="menuToggle" aria-label="Open menu"><i data-lucide="menu"></i></button>
+      </div>
+    </header>
+
+    <div class="mobile-drawer" id="mobileDrawer">
+      <div class="drawer-head">
+        <strong>Menu</strong>
+        <button class="icon-btn" id="closeDrawer" aria-label="Close menu"><i data-lucide="x"></i></button>
+      </div>
+      <a href="#/">Home</a>
+      <a href="#/shop">Shop</a>
+      <a href="#/cart">Cart</a>
+      <a href="#/account">Account</a>
+      <a href="#/support">Support Chat</a>
+      <a href="#/admin">Admin</a>
+    </div>
+
+    <div class="search-panel" id="searchPanel">
+      <div class="search-box">
+        <i data-lucide="search"></i>
+        <input id="globalSearch" type="search" placeholder="Search caps, colors, collections..." />
+        <button class="icon-btn" id="closeSearch" aria-label="Close search"><i data-lucide="x"></i></button>
+      </div>
+      <div class="quick-tags">
+        <a href="#/search?q=black">Black caps</a>
+        <a href="#/search?q=orange">Orange accent</a>
+        <a href="#/search?q=street">Streetwear</a>
+        <a href="#/search?q=new">New arrivals</a>
+      </div>
+    </div>
+
+    <main id="app" tabindex="-1"></main>
+
+    <button class="back-top" id="backTop" aria-label="Back to top"><i data-lucide="arrow-up"></i></button>
+
+    <div class="chat-fab">
+      <a href="#/support" aria-label="Customer support chat"><i data-lucide="message-circle"></i></a>
+    </div>
+
+    <footer class="site-footer">
+      <div>
+        <a class="brand footer-brand" href="#/">
+          <span class="brand-mark">H</span>
+          <span>HATIN</span>
+        </a>
+        <p>Wear Your Style. Premium caps for confident everyday expression.</p>
+      </div>
+      <div>
+        <h4>Shop</h4>
+        <a href="#/shop">All Products</a>
+        <a href="#/recent">Recently Viewed</a>
+        <a href="#/compare">Compare</a>
+      </div>
+      <div>
+        <h4>Support</h4>
+        <a href="#/faq">FAQs</a>
+        <a href="#/shipping">Shipping</a>
+        <a href="#/returns">Returns</a>
+        <a href="#/contact">Contact</a>
+      </div>
+      <div>
+        <h4>Legal</h4>
+        <a href="#/privacy">Privacy Policy</a>
+        <a href="#/terms">Terms</a>
+      </div>
+    </footer>
+
+    <div class="cookie-banner" id="cookieBanner">
+      <span>We use cookies to improve your shopping experience.</span>
+      <button class="btn btn-dark btn-sm" id="acceptCookies">Accept</button>
+    </div>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
